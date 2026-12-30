@@ -1,7 +1,7 @@
 # Trusting the tool, questioning the output
 ## The asymmetry of trust in generative AI
 
-**Reproduction package | Computers in Human Behavior manuscript**
+**Reproduction package**
 
 This study examines trust in AI assistance for one's own tasks and trust in AI-assisted content produced by others, using two survey waves (2023: 202 respondents; 2026: 290 respondents; total: 492). Its Reflexive Trust Calibration Model (RTCM) distinguishes target-specific trust, the signed trust gap, expected openness, societal concern, and preferences for broad public access.
 
