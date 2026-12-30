@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this reproduction package, please cite the accompanying study."
+title: "Trusting the tool, questioning the output: The asymmetry of trust in generative AI"
+type: software
+authors:
+  - family-names: "REPLACE_WITH_SURNAME"
+    given-names: "REPLACE_WITH_GIVEN_NAMES"
+version: 1.0.0
+# Add the final repository URL, release date, ORCID, article DOI and archive DOI
+# after the authors have confirmed them. Rename this template to CITATION.cff.

@@ -1,0 +1,20 @@
+\begin{table}[pos=!htbp]
+\caption{Repeated stratified cross-validation.}
+\label{tab:generated_cv}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}
+\toprule
+Specification & AUC & Brier score \\
+\midrule
+Baseline & 0.4921 & 0.2476 \\
+Base specification & 0.6819 & 0.2245 \\
+Base plus mean trust & 0.6754 & 0.2269 \\
+Base plus mean trust and gap & 0.6810 & 0.2260 \\
+Base plus mean trust and openness & 0.6870 & 0.2228 \\
+Full specification & 0.6867 & 0.2234 \\
+\bottomrule
+\end{tabularx}
+\par\vspace{3pt}\begin{minipage}{\linewidth}\footnotesize\textit{Note.} Thirty repetitions of five-fold validation, using 262 complete observed response profiles.\end{minipage}
+\end{table}

@@ -1,0 +1,39 @@
+source_column_zero_based,question_or_field_label
+0,Timestamp
+1,"Consent Statement:
+I have read and understood the purpose of this survey and its data privacy policy. I voluntarily consent to the anonymous use of my responses for research purposes in accordance with applicable data protection regulations, including the GDPR."
+2,What is your age-group?
+3,Did you participate in a previous version of this survey?
+4,How familiar are you with generative AI technologies?
+5,"How frequently do you use AI or generative AI tools (e.g., ChatGPT, Gemini, Claude)?"
+6,"Which AI tools, if any, do you use most often, and in what capacity do you typically use them (e.g., simple assistance, complex tasks, or agentic/autonomous workflows)?"
+7,For which types of tasks do you feel comfortable using AI assistance?
+8,How has your use of generative AI changed over the past two years?
+9,To what extent do you trust AI-generated assistance in completing your tasks?
+10,"How trustworthy do you consider others' content created with AI assistance (e.g., text, code, artwork, research)?"
+11,"How trustworthy do you consider content created without AI assistance (e.g., text, code, artwork, research)?"
+12,To what extent do you trust that people are transparent about their use of AI when creating content or completing tasks?
+13,"Compared to 2-3 years ago, has your trust in generative AI changed?"
+14,Do you believe access to AI tools should be broadly available to the public?
+15,"Please explain your answer, if you would like to elaborate"
+16,Mark some of the feelings that the advancement of generative AI invokes in you: [Fear]
+17,Mark some of the feelings that the advancement of generative AI invokes in you: [Excitement]
+18,Mark some of the feelings that the advancement of generative AI invokes in you: [Doubt]
+19,Mark some of the feelings that the advancement of generative AI invokes in you: [Optimism]
+20,Mark some of the feelings that the advancement of generative AI invokes in you: [Enthusiasm ]
+21,Mark some of the feelings that the advancement of generative AI invokes in you: [Discomfort]
+22,Mark some of the feelings that the advancement of generative AI invokes in you: [Curiosity]
+23,Mark some of the feelings that the advancement of generative AI invokes in you: [Anxiety]
+24,Are there any additional thoughts or feelings about generative AI you would like to share?
+25,"Overall, do you believe advances in AI will have a positive impact on society?"
+26,"Overall, do you believe advances in AI will have negative impacts on society?"
+27,How concerned are you about the following aspects of generative AI?  [Privacy risks]
+28,How concerned are you about the following aspects of generative AI?  [Misinformation]
+29,How concerned are you about the following aspects of generative AI?  [Job displacement]
+30,How concerned are you about the following aspects of generative AI?  [Bias/discrimination]
+31,How concerned are you about the following aspects of generative AI?  [Security risks]
+32,How concerned are you about the following aspects of generative AI?  [Ethical misuse]
+33,How concerned are you about the following aspects of generative AI?  [Loss of creativity]
+34,How concerned are you about the following aspects of generative AI?  [Overdependence on AI]
+35,How concerned are you about the following aspects of generative AI?  [Environmental impact]
+36,Are there any additional concerns regarding generative AI or its use that you would like to mention?

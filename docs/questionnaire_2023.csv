@@ -1,0 +1,27 @@
+source_column_zero_based,question_or_field_label
+0,Timestamp
+1,Please denote your age-range:
+2,How would you rate your technical savviness:
+3,Have you used any AI tools/solutions?
+4,"If Yes, please state which one(s) and for what purposes?"
+5,How much do you trust AI tools in assisting you in (some of) your tasks?
+6,What kind of tasks would you entrust an AI tool with?
+7,"How much do you trust the results  (artwork, literature or academic writing, code, etc.) of others that were assisted by AI?"
+8,"How much do you trust others’ good results (artwork, literature or academic writing, code, etc.) to have been produced without the assistance of AI?"
+9,Do you think AI tools should be available to everyone?
+10,Please  further  elaborate your previous answer:
+11,Mark some of the feelings that the advancement of generative AI invokes in you: [Fear]
+12,Mark some of the feelings that the advancement of generative AI invokes in you: [Excitement]
+13,Mark some of the feelings that the advancement of generative AI invokes in you: [Doubt]
+14,Mark some of the feelings that the advancement of generative AI invokes in you: [Relief]
+15,Mark some of the feelings that the advancement of generative AI invokes in you: [Happiness]
+16,Mark some of the feelings that the advancement of generative AI invokes in you: [Enthusiasm ]
+17,Mark some of the feelings that the advancement of generative AI invokes in you: [Repulsiveness]
+18,Mark some of the feelings that the advancement of generative AI invokes in you: [Curiosity]
+19,Mark some of the feelings that the advancement of generative AI invokes in you: [Paranoia]
+20,"If needed, please add other feelings that are not on the above list:"
+21,Do you think AI advancements will bring more benefit to society?
+22,Do you think AI advancements will bring more harm to society?
+23,Any additional comments you may have:
+24,"Consent statement:
+I am aware of the purpose of the survey and its data usage policy and i consent to provide my input under those conditions, freely and responsibly."
