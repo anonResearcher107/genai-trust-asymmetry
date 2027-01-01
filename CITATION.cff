@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this reproduction package, please cite the accompanying study."
+title: "Trusting the tool, questioning the output: The asymmetry of trust in generative AI"
+type: software
+authors:
+  - family-names: "Anonymous"
+    given-names: "Authors"
+version: 1.0.0
+# Final repository URL, release date, ORCID, article DOI and archive DOI to be added.
